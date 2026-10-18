@@ -5,8 +5,8 @@ original project, so the links stay valid even though I no longer keep the forks
 
 | Project | Contribution | Status |
 |---|---|---|
-| [mozilla/web-ext](https://github.com/mozilla/web-ext) ![stars](https://img.shields.io/github/stars/mozilla/web-ext?style=flat-square&label=%E2%98%85) | [PR #3808](https://github.com/mozilla/web-ext/pull/3808): stop `web-ext sign` failing on AMO gateway timeouts | Closed after maintainer review |
-| [opencollective/opencollective](https://github.com/opencollective/opencollective) ![stars](https://img.shields.io/github/stars/opencollective/opencollective?style=flat-square&label=%E2%98%85) | [PR #8903](https://github.com/opencollective/opencollective/pull/8903): close the profile menu when opening Preview Features | Closed |
+| [mozilla/web-ext](https://github.com/mozilla/web-ext) (3.1k ★) | [PR #3808](https://github.com/mozilla/web-ext/pull/3808): stop `web-ext sign` failing on AMO gateway timeouts | Closed after maintainer review |
+| [opencollective/opencollective](https://github.com/opencollective/opencollective) (2.3k ★) | [PR #8903](https://github.com/opencollective/opencollective/pull/8903): close the profile menu when opening Preview Features | Closed |
 | [digithings-ai/digithings](https://github.com/digithings-ai/digithings) | [PR #2458](https://github.com/digithings-ai/digithings/pull/2458): React hydration error on the home pages | Closed after maintainer review |
 | [JaganParida/GradeFlow](https://github.com/JaganParida/GradeFlow) | [Issue #1](https://github.com/JaganParida/GradeFlow/issues/1): missing `.gitattributes` causes a 25,000-line phantom diff on Windows | Open |
 
