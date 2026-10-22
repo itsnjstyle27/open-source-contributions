@@ -9,6 +9,9 @@ original project, so the links stay valid even though I no longer keep the forks
 | [opencollective/opencollective](https://github.com/opencollective/opencollective) (2.3k ★) | [PR #8903](https://github.com/opencollective/opencollective/pull/8903): close the profile menu when opening Preview Features | Closed |
 | [digithings-ai/digithings](https://github.com/digithings-ai/digithings) | [PR #2458](https://github.com/digithings-ai/digithings/pull/2458): React hydration error on the home pages | Closed after maintainer review |
 | [JaganParida/GradeFlow](https://github.com/JaganParida/GradeFlow) | [Issue #1](https://github.com/JaganParida/GradeFlow/issues/1): missing `.gitattributes` causes a 25,000-line phantom diff on Windows | Open |
+| [mdn/content](https://github.com/mdn/content) (11.1k ★) | [PR #46231](https://github.com/mdn/content/pull/46231): fix the VRAM budget advice and canvas sizing guidance on the WebGL best practices page | Draft |
+| [nuxt/ui](https://github.com/nuxt/ui) (7k ★) | [PR #7261](https://github.com/nuxt/ui/pull/7261): keep `USelect` corners rounded in a `UFieldGroup` when it has a `name` | Draft |
+| [QwikDev/qwik](https://github.com/QwikDev/qwik) (22.1k ★) | [PR #9270](https://github.com/QwikDev/qwik/pull/9270): explain controlled and uncontrolled inputs in the React cheat sheet | Draft |
 
 ---
 
@@ -54,3 +57,42 @@ real mismatch.
 
 **What I did.** Reported it with a reproduction and the impact on reviews, and offered a fix as a
 pull request.
+
+## mdn/content: WebGL best practices page
+
+**Problem.** Parts of the WebGL best practices page were outdated or didn't hold up. It said mobile
+devices have smaller screens, though many phones have as many device pixels as a laptop. Its
+depth/stencil memory note had no practical takeaway. Its canvas sizing example also made apps wait on a
+promise instead of using the usual `ResizeObserver` pattern
+([#26597](https://github.com/mdn/content/issues/26597)).
+
+**What I did.** Fixed the VRAM budget advice and explained how the depth/stencil note feeds into a VRAM
+estimate. I also made `ResizeObserver` with `device-pixel-content-box` the main recommendation for
+high-DPI canvases, and replaced the example with one that sizes the canvas in the observer callback,
+with a fallback for Safari (+36 / −22). I left the issue's texStorage point alone because I couldn't
+confirm it was still true.
+
+**Outcome.** Opened as a draft, not reviewed yet.
+
+## nuxt/ui: Select corners in a FieldGroup
+
+**Problem.** A `USelect` with a `name` inside a form lost its rounded end corners in a `UFieldGroup`
+([#5110](https://github.com/nuxt/ui/issues/5110)). `USelectMenu` had the same bug.
+
+**What I did.** Found that Reka UI renders a hidden native `<select>` (or `<input>`) right after the
+trigger, so the trigger was never the group's `:last-child`. I changed the Select theme to skip those
+hidden elements when looking for the last item, and added FieldGroup snapshot tests (+109 / −3 across
+5 files).
+
+**Outcome.** Opened as a draft, not reviewed yet.
+
+## Qwik: controlled and uncontrolled inputs
+
+**Problem.** The docs didn't explain how controlled and uncontrolled inputs work in Qwik, which is
+confusing for people coming from React ([#6336](https://github.com/QwikDev/qwik/issues/6336)).
+
+**What I did.** Added two sections to the React cheat sheet. One covers native inputs (`checked`,
+`onChange$` and `bind:checked`). The other shows a reusable `Toggle` component that uses `open`,
+`bind:open` and `onChange$` the same way native inputs do (+138 lines).
+
+**Outcome.** Opened as a draft, not reviewed yet.
