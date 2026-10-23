@@ -9,9 +9,9 @@ original project, so the links stay valid even though I no longer keep the forks
 | [opencollective/opencollective](https://github.com/opencollective/opencollective) (2.3k stars) | [PR #8903](https://github.com/opencollective/opencollective/pull/8903): close the profile menu when opening Preview Features | Closed |
 | [digithings-ai/digithings](https://github.com/digithings-ai/digithings) | [PR #2458](https://github.com/digithings-ai/digithings/pull/2458): React hydration error on the home pages | Closed after maintainer review |
 | [JaganParida/GradeFlow](https://github.com/JaganParida/GradeFlow) | [Issue #1](https://github.com/JaganParida/GradeFlow/issues/1): missing `.gitattributes` causes a 25,000-line phantom diff on Windows | Open |
-| [mdn/content](https://github.com/mdn/content) (11.1k stars) | [PR #46231](https://github.com/mdn/content/pull/46231): fix the VRAM budget advice and canvas sizing guidance on the WebGL best practices page | Draft |
-| [nuxt/ui](https://github.com/nuxt/ui) (7k stars) | [PR #7261](https://github.com/nuxt/ui/pull/7261): keep `USelect` corners rounded in a `UFieldGroup` when it has a `name` | Draft |
-| [QwikDev/qwik](https://github.com/QwikDev/qwik) (22.1k stars) | [PR #9270](https://github.com/QwikDev/qwik/pull/9270): explain controlled and uncontrolled inputs in the React cheat sheet | Draft |
+| [mdn/content](https://github.com/mdn/content) (11.1k stars) | [PR #46231](https://github.com/mdn/content/pull/46231): fix the VRAM budget advice and canvas sizing guidance on the WebGL best practices page | Open |
+| [nuxt/ui](https://github.com/nuxt/ui) (7k stars) | [PR #7261](https://github.com/nuxt/ui/pull/7261): keep `USelect` corners rounded in a `UFieldGroup` when it has a `name` | Merged |
+| [QwikDev/qwik](https://github.com/QwikDev/qwik) (22.1k stars) | [PR #9270](https://github.com/QwikDev/qwik/pull/9270): explain controlled and uncontrolled inputs in the React cheat sheet | Open |
 
 ## mozilla/web-ext: AMO timeouts during source upload
 
@@ -70,7 +70,7 @@ high-DPI canvases, and replaced the example with one that sizes the canvas in th
 with a fallback for Safari (+36 / −22). I left the issue's texStorage point alone because I couldn't
 confirm it was still true.
 
-**Outcome.** Opened as a draft, not reviewed yet.
+**Outcome.** Open, waiting for review.
 
 ## nuxt/ui: Select corners in a FieldGroup
 
@@ -82,7 +82,8 @@ trigger, so the trigger was never the group's `:last-child`. I changed the Selec
 hidden elements when looking for the last item, and added FieldGroup snapshot tests (+109 / −3 across
 5 files).
 
-**Outcome.** Opened as a draft, not reviewed yet.
+**Outcome.** Merged on 22 October 2026. The lead maintainer approved it, confirmed the fix in the
+REPL, and said the issue had been bugging him for a long time.
 
 ## Qwik: controlled and uncontrolled inputs
 
@@ -93,4 +94,4 @@ confusing for people coming from React ([#6336](https://github.com/QwikDev/qwik/
 `onChange$` and `bind:checked`). The other shows a reusable `Toggle` component that uses `open`,
 `bind:open` and `onChange$` the same way native inputs do (+138 lines).
 
-**Outcome.** Opened as a draft, not reviewed yet.
+**Outcome.** Open, waiting for review.
