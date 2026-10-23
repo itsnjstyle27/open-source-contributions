@@ -5,15 +5,13 @@ original project, so the links stay valid even though I no longer keep the forks
 
 | Project | Contribution | Status |
 |---|---|---|
-| [mozilla/web-ext](https://github.com/mozilla/web-ext) (3.1k ★) | [PR #3808](https://github.com/mozilla/web-ext/pull/3808): stop `web-ext sign` failing on AMO gateway timeouts | Closed after maintainer review |
-| [opencollective/opencollective](https://github.com/opencollective/opencollective) (2.3k ★) | [PR #8903](https://github.com/opencollective/opencollective/pull/8903): close the profile menu when opening Preview Features | Closed |
+| [mozilla/web-ext](https://github.com/mozilla/web-ext) (3.1k stars) | [PR #3808](https://github.com/mozilla/web-ext/pull/3808): stop `web-ext sign` failing on AMO gateway timeouts | Closed after maintainer review |
+| [opencollective/opencollective](https://github.com/opencollective/opencollective) (2.3k stars) | [PR #8903](https://github.com/opencollective/opencollective/pull/8903): close the profile menu when opening Preview Features | Closed |
 | [digithings-ai/digithings](https://github.com/digithings-ai/digithings) | [PR #2458](https://github.com/digithings-ai/digithings/pull/2458): React hydration error on the home pages | Closed after maintainer review |
 | [JaganParida/GradeFlow](https://github.com/JaganParida/GradeFlow) | [Issue #1](https://github.com/JaganParida/GradeFlow/issues/1): missing `.gitattributes` causes a 25,000-line phantom diff on Windows | Open |
-| [mdn/content](https://github.com/mdn/content) (11.1k ★) | [PR #46231](https://github.com/mdn/content/pull/46231): fix the VRAM budget advice and canvas sizing guidance on the WebGL best practices page | Draft |
-| [nuxt/ui](https://github.com/nuxt/ui) (7k ★) | [PR #7261](https://github.com/nuxt/ui/pull/7261): keep `USelect` corners rounded in a `UFieldGroup` when it has a `name` | Draft |
-| [QwikDev/qwik](https://github.com/QwikDev/qwik) (22.1k ★) | [PR #9270](https://github.com/QwikDev/qwik/pull/9270): explain controlled and uncontrolled inputs in the React cheat sheet | Draft |
-
----
+| [mdn/content](https://github.com/mdn/content) (11.1k stars) | [PR #46231](https://github.com/mdn/content/pull/46231): fix the VRAM budget advice and canvas sizing guidance on the WebGL best practices page | Draft |
+| [nuxt/ui](https://github.com/nuxt/ui) (7k stars) | [PR #7261](https://github.com/nuxt/ui/pull/7261): keep `USelect` corners rounded in a `UFieldGroup` when it has a `name` | Draft |
+| [QwikDev/qwik](https://github.com/QwikDev/qwik) (22.1k stars) | [PR #9270](https://github.com/QwikDev/qwik/pull/9270): explain controlled and uncontrolled inputs in the React cheat sheet | Draft |
 
 ## mozilla/web-ext: AMO timeouts during source upload
 
