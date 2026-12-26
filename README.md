@@ -1,14 +1,14 @@
 # Open-source contributions
 
-My work on other people's projects, in one place: **54 merged pull requests across 15 repositories**, as of
-25 December 2026. Each one was reviewed by the project's maintainers. GitHub has the
+My work on other people's projects, in one place: **60 merged pull requests across 15 repositories**, as of
+26 December 2026. Each one was reviewed by the project's maintainers. GitHub has the
 [current list](https://github.com/search?q=author%3Aitsnjstyle27+is%3Apr+is%3Amerged+-user%3Aitsnjstyle27+-user%3ASK8-infi+-user%3Asinghsrijan46&type=pullrequests).
 
 | Project | Merged | What it is |
 |---|---|---|
 | [Kubescape](https://github.com/search?q=org%3Akubescape+author%3Aitsnjstyle27+is%3Apr+is%3Amerged&type=pullrequests) | 26 | Kubernetes security scanner (12k stars), its rules, its admission policies and a Git link parser |
+| [SageMath](https://github.com/sagemath/sage/pulls?q=is%3Apr+author%3Aitsnjstyle27+is%3Amerged) | 11 | Mathematics software |
 | [PipeCD](https://github.com/pipe-cd/pipecd/pulls?q=is%3Apr+author%3Aitsnjstyle27+is%3Amerged) | 7 | Continuous delivery |
-| [SageMath](https://github.com/sagemath/sage/pulls?q=is%3Apr+author%3Aitsnjstyle27+is%3Amerged) | 5 | Mathematics software |
 | [OpenMRS](https://github.com/search?q=org%3Aopenmrs+author%3Aitsnjstyle27+is%3Apr+is%3Amerged&type=pullrequests) | 5 | Medical records platform: the cohort builder and the patient chart |
 | [Headlamp](https://github.com/kubernetes-sigs/headlamp/pulls?q=is%3Apr+author%3Aitsnjstyle27+is%3Amerged) | 2 | Kubernetes SIG UI (7.8k stars) |
 | [Qwik](https://github.com/QwikDev/qwik/pulls?q=is%3Apr+author%3Aitsnjstyle27+is%3Amerged) | 2 | Web framework (22k stars) |
@@ -19,7 +19,7 @@ My work on other people's projects, in one place: **54 merged pull requests acro
 | [IndexedDB Import Export](https://github.com/AOSSIE-Org/IndexedDB-Import-Export/pulls?q=is%3Apr+author%3Aitsnjstyle27+is%3Amerged) | 1 | Browser database backups by AOSSIE |
 
 <details>
-<summary><b>All 54 merged pull requests</b></summary>
+<summary><b>All 60 merged pull requests</b></summary>
 
 **kubescape/kubescape**
 
@@ -59,6 +59,20 @@ My work on other people's projects, in one place: **54 merged pull requests acro
 
 - [#232](https://github.com/kubescape/cel-admission-library/pull/232) fix(C-0075): allow digest-pinned images tagged latest (16 Dec 2026)
 
+**sagemath/sage**
+
+- [#43423](https://github.com/sagemath/sage/pull/43423) Fix crash of Sage when drawing from an empty GeneralDiscreteDistribution (25 Dec 2026)
+- [#43416](https://github.com/sagemath/sage/pull/43416) Fix rank and unrank of integer vectors of sum 0 or length 0 (25 Dec 2026)
+- [#43387](https://github.com/sagemath/sage/pull/43387) Fix plane partitions in boxes with a side of length 0 (25 Dec 2026)
+- [#43349](https://github.com/sagemath/sage/pull/43349) Fix the membership test of Tuples and UnorderedTuples (25 Dec 2026)
+- [#43346](https://github.com/sagemath/sage/pull/43346) Fix membership test for Combinations of a multiset (25 Dec 2026)
+- [#43341](https://github.com/sagemath/sage/pull/43341) Fix the count of Lyndon words of length 0 and of an all-zero evaluation (25 Dec 2026)
+- [#43099](https://github.com/sagemath/sage/pull/43099) Return 1 from multinomial() with no arguments (25 Nov 2026)
+- [#43114](https://github.com/sagemath/sage/pull/43114) Make the empty graph vertex transitive and ignore empty partition cells in is_vertex_transitive (14 Nov 2026)
+- [#43093](https://github.com/sagemath/sage/pull/43093) Link the titles in the PDF reference index to the PDF files (8 Nov 2026)
+- [#43036](https://github.com/sagemath/sage/pull/43036) Allow multiplying an ideal of an order by a number field element on the left (8 Nov 2026)
+- [#43052](https://github.com/sagemath/sage/pull/43052) Raise ValueError instead of asserting in ModulesWithBasis coefficient (28 Oct 2026)
+
 **pipe-cd/pipecd**
 
 - [#7788](https://github.com/pipe-cd/pipecd/pull/7788) Show the error text in the Kubernetes plugins' apply logs (24 Dec 2026)
@@ -68,14 +82,6 @@ My work on other people's projects, in one place: **54 merged pull requests acro
 - [#7768](https://github.com/pipe-cd/pipecd/pull/7768) Set Content-Type on webhook notifications (13 Dec 2026)
 - [#7537](https://github.com/pipe-cd/pipecd/pull/7537) Check every RBAC policy in the role dialog (14 Nov 2026)
 - [#7523](https://github.com/pipe-cd/pipecd/pull/7523) Fix how the log viewer reads ANSI escape codes (26 Oct 2026)
-
-**sagemath/sage**
-
-- [#43099](https://github.com/sagemath/sage/pull/43099) Return 1 from multinomial() with no arguments (25 Nov 2026)
-- [#43114](https://github.com/sagemath/sage/pull/43114) Make the empty graph vertex transitive and ignore empty partition cells in is_vertex_transitive (14 Nov 2026)
-- [#43093](https://github.com/sagemath/sage/pull/43093) Link the titles in the PDF reference index to the PDF files (8 Nov 2026)
-- [#43036](https://github.com/sagemath/sage/pull/43036) Allow multiplying an ideal of an order by a number field element on the left (8 Nov 2026)
-- [#43052](https://github.com/sagemath/sage/pull/43052) Raise ValueError instead of asserting in ModulesWithBasis coefficient (28 Oct 2026)
 
 **openmrs/openmrs-esm-cohortbuilder-app**
 
